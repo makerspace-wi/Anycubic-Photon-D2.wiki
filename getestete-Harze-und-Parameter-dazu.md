@@ -1,0 +1,1 @@
+hier kommen die Tipps für die Resins rein
