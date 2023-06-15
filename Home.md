@@ -1,1 +1,1 @@
-Welcome to the Anycubic-Photon-D2 wiki!
+Um die Anleitung für den Photon D2 nicht zu überfrachten, habe ich hier mal ein Wiki angefangen
